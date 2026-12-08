@@ -1,5 +1,4 @@
-import { Component, OnInit, computed, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, OnInit, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
@@ -26,7 +25,6 @@ export interface BoxartPickerData {
   selector: 'app-boxart-picker-dialog',
   standalone: true,
   imports: [
-    CommonModule,
     FormsModule,
     MatDialogModule,
     MatButtonModule,
@@ -38,6 +36,7 @@ export interface BoxartPickerData {
     MatChipsModule,
   ],
   templateUrl: './boxart-picker-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './boxart-picker-dialog.component.scss',
 })
 export class BoxartPickerDialogComponent implements OnInit {

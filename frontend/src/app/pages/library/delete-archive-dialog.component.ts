@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
@@ -30,6 +30,7 @@ export interface DeleteArchiveData {
     MatChipsModule,
   ],
   templateUrl: './delete-archive-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './delete-archive-dialog.component.scss',
 })
 export class DeleteArchiveDialogComponent {

@@ -92,7 +92,7 @@ filesystem contract a backend invariant instead of a manual checklist.
 - Windows 10/11 or Linux. Windows uses the `make.ps1` task runner
   (PowerShell); Linux uses the `Makefile`. macOS is untested.
 - Python 3.10+.
-- Node 20+. On Windows, `make.ps1` expects Node at `C:\nodejs\` — adjust the
+- Node 22.22+ (or 24.15+ / 26+). On Windows, `make.ps1` expects Node at `C:\nodejs\` — adjust the
   `Use-Node` function near the top of `make.ps1` if yours lives elsewhere.
 - Linux only, for the Settings → **Browse…** folder picker: `zenity` or
   `kdialog` (preferred), otherwise Python's `tkinter` (e.g. `python3-tk`). On
@@ -222,7 +222,7 @@ minui-manager/
 │   │                             boxart_libretro, boxart_steamgriddb,
 │   │                             image_processor, library_backup, folder_picker
 │   └── tests/                    20 test modules covering the above
-├── frontend/                     Angular 19 + Material (synthwave theme)
+├── frontend/                     Angular 22 + Material (synthwave theme)
 │   └── src/app/
 │       ├── pages/                games, library, settings
 │       └── services/             typed API clients

@@ -1,5 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
   MAT_DIALOG_DATA,
@@ -38,7 +37,6 @@ type Phase =
   selector: 'app-send-to-device-dialog',
   standalone: true,
   imports: [
-    CommonModule,
     MatDialogModule,
     MatButtonModule,
     MatIconModule,
@@ -48,6 +46,7 @@ type Phase =
     MatTooltipModule,
   ],
   templateUrl: './send-to-device-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './send-to-device-dialog.component.scss',
 })
 export class SendToDeviceDialogComponent {

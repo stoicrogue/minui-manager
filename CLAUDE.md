@@ -89,7 +89,7 @@ Network is faked: `boxart_libretro.fetch_listing` and `boxart_steamgriddb.search
 
 ## Frontend notes
 
-Angular 19 + Material (synthwave theme). Standalone components. Routes: `/games`, `/library`, `/settings` (default → `/games`). Box-art `<img>` tags cache-bust by appending `?t=` on refresh — preserve when editing.
+Angular 22 + Material (synthwave theme). Standalone components; each pins `ChangeDetectionStrategy.Eager` (v22 defaults to OnPush). Unit tests run on Vitest (`ng test`). Routes: `/games`, `/library`, `/settings` (default → `/games`). Box-art `<img>` tags cache-bust by appending `?t=` on refresh — preserve when editing.
 
 CORS allows `localhost:4200` (the dev server proxy). The FastAPI SPA static-file mount falls back to `index.html` for unknown non-`/api/` paths so client-side routing works on hard reload.
 
