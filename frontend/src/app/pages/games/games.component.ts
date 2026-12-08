@@ -1,5 +1,4 @@
-import { Component, OnInit, computed, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, OnInit, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { MatCardModule } from '@angular/material/card';
 import { MatIconModule } from '@angular/material/icon';
@@ -24,7 +23,6 @@ interface NotReadyDetail {
   selector: 'app-games-page',
   standalone: true,
   imports: [
-    CommonModule,
     RouterLink,
     MatCardModule,
     MatIconModule,
@@ -36,6 +34,7 @@ interface NotReadyDetail {
     MatSnackBarModule,
   ],
   templateUrl: './games.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './games.component.scss',
 })
 export class GamesComponent implements OnInit {

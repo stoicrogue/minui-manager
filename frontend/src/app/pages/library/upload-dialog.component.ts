@@ -1,5 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
@@ -31,7 +30,6 @@ type Step = 'pick' | 'uploading' | 'review' | 'confirming';
   selector: 'app-upload-dialog',
   standalone: true,
   imports: [
-    CommonModule,
     FormsModule,
     MatDialogModule,
     MatButtonModule,
@@ -45,6 +43,7 @@ type Step = 'pick' | 'uploading' | 'review' | 'confirming';
     MatDividerModule,
   ],
   templateUrl: './upload-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './upload-dialog.component.scss',
 })
 export class UploadDialogComponent {

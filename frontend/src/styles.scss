@@ -190,7 +190,7 @@ button[mat-flat-button][color='primary']:hover {
 
 // Form fields — neon focus ring.
 .mat-mdc-form-field {
-  --mdc-outlined-text-field-focus-outline-color: var(--sw-cyan);
-  --mdc-outlined-text-field-focus-label-text-color: var(--sw-cyan);
-  --mdc-outlined-text-field-caret-color: var(--sw-cyan);
+  --mat-form-field-outlined-focus-outline-color: var(--sw-cyan);
+  --mat-form-field-outlined-focus-label-text-color: var(--sw-cyan);
+  --mat-form-field-outlined-caret-color: var(--sw-cyan);
 }

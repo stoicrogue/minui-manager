@@ -1,4 +1,4 @@
-import { Component, OnInit, computed, inject, signal } from '@angular/core';
+import { Component, OnInit, computed, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { MatCardModule } from '@angular/material/card';
 import { MatButtonModule } from '@angular/material/button';
@@ -36,6 +36,7 @@ import { DeleteArchiveDialogComponent } from './delete-archive-dialog.component'
     MatCheckboxModule,
   ],
   templateUrl: './library.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './library.component.scss',
 })
 export class LibraryComponent implements OnInit {

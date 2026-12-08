@@ -1,5 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
 import {
   MAT_DIALOG_DATA,
@@ -21,7 +20,6 @@ export interface RemoveGameData {
   selector: 'app-remove-game-dialog',
   standalone: true,
   imports: [
-    CommonModule,
     MatDialogModule,
     MatButtonModule,
     MatIconModule,
@@ -29,6 +27,7 @@ export interface RemoveGameData {
     MatChipsModule,
   ],
   templateUrl: './remove-game-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './remove-game-dialog.component.scss',
 })
 export class RemoveGameDialogComponent {

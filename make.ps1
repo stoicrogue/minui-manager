@@ -12,7 +12,7 @@ $venvActivate = ".\.venv\Scripts\Activate.ps1"
 # `ng` / `npm` work regardless of how the shell was launched.
 function Use-Node {
     if (-not (Test-Path "C:\nodejs\node.exe")) {
-        throw "Node not found at C:\nodejs. Install Node 20+ or adjust make.ps1."
+        throw "Node not found at C:\nodejs. Install Node 22.22+ or adjust make.ps1."
     }
     if ($env:Path -notlike "*C:\nodejs*") {
         $env:Path = "C:\nodejs;" + $env:Path
